@@ -1,8 +1,6 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/es.xml.gz"
 #EXTINF:-1 tvg-id="67b4aff37d8025b161069365" tvg-name="NCIS" tvg-logo="https://images.pluto.tv/channels/67b4aff37d8025b161069365/colorLogoPNG.png",NCIS
 https://jmp2.uk/plu-67b4aff37d8025b161069365.m3u8
-#EXTINF:-1 tvg-id="69f8b5e9c2b638404fe8f818" tvg-name="El último tema" tvg-logo="https://images.pluto.tv/channels/69f8b5e9c2b638404fe8f818/colorLogoPNG_1797002677613.png",El último tema
-https://jmp2.uk/plu-69f8b5e9c2b638404fe8f818.m3u8
 #EXTINF:-1 tvg-id="5f984f4a09e92d0007d74647" tvg-name="Archivos Forenses" tvg-logo="https://images.pluto.tv/channels/5f984f4a09e92d0007d74647/colorLogoPNG_1763542909820.png",Archivos Forenses
 https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8
 #EXTINF:-1 tvg-id="628751bb7154a40007168843" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/628751bb7154a40007168843/colorLogoPNG_1748431640253.png",South Park
