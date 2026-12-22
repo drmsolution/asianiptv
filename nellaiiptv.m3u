@@ -1,5 +1,169 @@
 #EXTM3U
+#EXTINF:-1 tvg-chno="1" tvg-id="344" tvg-name="INFO" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1780511754.webp" group-title="",1 INFO
+https://srv4.nellaiiptv.com/live/info-channel/index.m3u8
+#EXTINF:-1 tvg-chno="1" tvg-id="344" tvg-name="INFO" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1780511754.webp" group-title="",1 INFO [RTMP]
+
 #EXTINF:-1 tvg-chno="2" tvg-id="2" tvg-name="DURESH TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787301696.webp" group-title="Entertainment",2 DURESH TV
 http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="2" tvg-name="DURESH TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787301696.webp" group-title="Entertainment",2 DURESH TV [RTMP]
 rtmp://103.78.164.108:1935/static/PDPTV
+#EXTINF:-1 tvg-chno="3" tvg-id="1" tvg-name="PDP TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/pdp_tv_1770711747.webp" group-title="Entertainment",3 PDP TV
+http://srvvii.nellaiiptv.com:8033/app-restream/00e073-pdptv/index.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="1" tvg-name="PDP TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/pdp_tv_1770711747.webp" group-title="Entertainment",3 PDP TV [RTMP]
+rtmp://pdptv.stream.nellaiiptv.com/pdptv/pdptv-
+#EXTINF:-1 tvg-chno="4" tvg-id="4" tvg-name="APPLE TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/apple_tv_1770712629.webp" group-title="Entertainment",4 APPLE TV
+http://appletv.live.mystreams.in:80/live/appletv/index.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="4" tvg-name="APPLE TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/apple_tv_1770712629.webp" group-title="Entertainment",4 APPLE TV [RTMP]
+
+#EXTINF:-1 tvg-chno="5" tvg-id="3" tvg-name="SMS TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/sms_tv_1770712766.webp" group-title="Entertainment",5 SMS TV
+http://srvvii.nellaiiptv.com:8033/app-restream/vf2ynq-smstv/index.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-id="3" tvg-name="SMS TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/sms_tv_1770712766.webp" group-title="Entertainment",5 SMS TV [RTMP]
+rtmp://sx.nellaiiptv.com:1935/live/smstv
+#EXTINF:-1 tvg-chno="6" tvg-id="26" tvg-name="THENTRAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/thentral_tv_1770712936.webp" group-title="Entertainment",6 THENTRAL TV
+http://srvvii.nellaiiptv.com:8033/app-restream/j0tt23-thendraltv/index.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-id="26" tvg-name="THENTRAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/thentral_tv_1770712936.webp" group-title="Entertainment",6 THENTRAL TV [RTMP]
+
+#EXTINF:-1 tvg-chno="7" tvg-id="27" tvg-name="ROYAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/royal_tv_1770713037.webp" group-title="Entertainment",7 ROYAL TV
+http://srvvii.nellaiiptv.com:8033/app-restream/2fx62e-royaltv/index.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="27" tvg-name="ROYAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/royal_tv_1770713037.webp" group-title="Entertainment",7 ROYAL TV [RTMP]
+rtmp://royaltv.nellaiiptv.com/live/strm-bx74
+#EXTINF:-1 tvg-chno="8" tvg-id="337" tvg-name="CRAYONZ TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787293302.webp" group-title="Entertainment",8 CRAYONZ TV
+http://sanplayout.xyz/live2/crayonztv/index.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="337" tvg-name="CRAYONZ TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787293302.webp" group-title="Entertainment",8 CRAYONZ TV [RTMP]
+http://sanplayout.xyz/live2/crayonztv/index.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="119" tvg-name="SHARK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shark_tv_1770713207.webp" group-title="Entertainment",9 SHARK TV
+http://srvvii.nellaiiptv.com:8033/app-restream/av4i2-sharktv/index.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="119" tvg-name="SHARK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shark_tv_1770713207.webp" group-title="Entertainment",9 SHARK TV [RTMP]
+rtmp://sharktv.stream.nellaiiptv.com:1935/live/789456
+#EXTINF:-1 tvg-chno="10" tvg-id="28" tvg-name="V TAMIL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/v_tamil_tv_1770713302.webp" group-title="Entertainment",10 V TAMIL TV
+http://srvvii.nellaiiptv.com:8033/app-restream/88kp4t-vtamizhtv/index.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-id="28" tvg-name="V TAMIL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/v_tamil_tv_1770713302.webp" group-title="Entertainment",10 V TAMIL TV [RTMP]
+rtmp://stream.dureshtech.com/vtv/vtv
+#EXTINF:-1 tvg-chno="11" tvg-id="30" tvg-name="GJV TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/gjv_tv_1770713443.webp" group-title="Entertainment",11 GJV TV
+http://srvvii.nellaiiptv.com:8033/app-restream/dbjd1j-gjvtv/index.m3u8
+#EXTINF:-1 tvg-chno="11" tvg-id="30" tvg-name="GJV TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/gjv_tv_1770713443.webp" group-title="Entertainment",11 GJV TV [RTMP]
+rtmp://gjvtv.nellaiiptv.com/live/shygkw
+#EXTINF:-1 tvg-chno="12" tvg-id="301" tvg-name="RIGHT TV" tvg-logo="https://files.catbox.moe/bjqn2m.gif" group-title="Entertainment",12 RIGHT TV
+https://srv-i.maduraiiptv.in/live/righttv-hd/index.m3u8
+#EXTINF:-1 tvg-chno="12" tvg-id="301" tvg-name="RIGHT TV" tvg-logo="https://files.catbox.moe/bjqn2m.gif" group-title="Entertainment",12 RIGHT TV [RTMP]
+rtmp://righttv.stream.onecloudlive.in:1935/righttv/live
+#EXTINF:-1 tvg-chno="14" tvg-id="112" tvg-name="SHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp" group-title="Entertainment",14 SHAKTHI TV
+https://stream.onecloudlive.in/sachintv/sakthitv/index.m3u8
+#EXTINF:-1 tvg-chno="14" tvg-id="112" tvg-name="SHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp" group-title="Entertainment",14 SHAKTHI TV [RTMP]
+None
+#EXTINF:-1 tvg-chno="15" tvg-id="29" tvg-name="ARUN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/arun_tv_1770713108.webp" group-title="Entertainment",15 ARUN TV
+http://srvvii.nellaiiptv.com:8033/app-restream/113d709-aruntv/index.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="29" tvg-name="ARUN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/arun_tv_1770713108.webp" group-title="Entertainment",15 ARUN TV [RTMP]
+rtmp://stream.dureshtech.com/live/aruntv
+#EXTINF:-1 tvg-chno="16" tvg-id="288" tvg-name="Naveen TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1772874205.webp" group-title="Entertainment",16 Naveen TV
+http://srvvii.nellaiiptv.com:8033/app-restream/b3nd9s-naveentv/index.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="288" tvg-name="Naveen TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1772874205.webp" group-title="Entertainment",16 Naveen TV [RTMP]
+rtmp://naveentv.stream.nellaiiptv.com/live/naveentv
+#EXTINF:-1 tvg-chno="17" tvg-id="342" tvg-name="i TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784626706.webp" group-title="Entertainment",17 i TV
+https://deva1.nellaiiptv.com/live/itv/index.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="342" tvg-name="i TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784626706.webp" group-title="Entertainment",17 i TV [RTMP]
+
+#EXTINF:-1 tvg-chno="18" tvg-id="345" tvg-name="LOURDES TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1781266470.webp" group-title="Devotional",18 LOURDES TV
+http://srvvii.nellaiiptv.com:8033/app-restream/u2m3so-lourdestv/index.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="345" tvg-name="LOURDES TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1781266470.webp" group-title="Devotional",18 LOURDES TV [RTMP]
+rtmp://pondicherry-lourdestv.stream.nellaiiptv.com:1935/live/pondicherry-lourdestv
+#EXTINF:-1 tvg-chno="19" tvg-id="369" tvg-name="SWASTIK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784549154.webp" group-title="Entertainment",19 SWASTIK TV
+http://srvvii.nellaiiptv.com:8033/app-restream/rhk94a-swasthiktv/index.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="369" tvg-name="SWASTIK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784549154.webp" group-title="Entertainment",19 SWASTIK TV [RTMP]
+
+#EXTINF:-1 tvg-chno="20" tvg-id="334" tvg-name="BUDDHA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1778731263.webp" group-title="Entertainment",20 BUDDHA TV
+https://srv2.nellaiiptv.com/live/buddhatv/index.m3u8
+#EXTINF:-1 tvg-chno="20" tvg-id="334" tvg-name="BUDDHA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1778731263.webp" group-title="Entertainment",20 BUDDHA TV [RTMP]
+rtmp://buddhatv.stream.nellaiiptv.com/live/buddhatv
+#EXTINF:-1 tvg-chno="21" tvg-id="367" tvg-name="SELFIE HD TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784266089.webp" group-title="Entertainment",21 SELFIE HD TV
+https://selfie.proxy.nellaiiptv.com/app-restream/150cqo-selfietv/index.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="367" tvg-name="SELFIE HD TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1784266089.webp" group-title="Entertainment",21 SELFIE HD TV [RTMP]
+
+#EXTINF:-1 tvg-chno="22" tvg-id="368" tvg-name="S TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1783178029.webp" group-title="Entertainment",22 S TV
+http://srvvii.nellaiiptv.com:8033/app-restream/rwtcaa-stv/index.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="368" tvg-name="S TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1783178029.webp" group-title="Entertainment",22 S TV [RTMP]
+rtmp://stv.stream.nellaiiptv.com/live/stv
+#EXTINF:-1 tvg-chno="30" tvg-id="141" tvg-name="STAR FM" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/star_fm_1770714428.webp" group-title="Radio",30 STAR FM
+https://play.rtmp1.nellaiiptv.com/hls/264782/index.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-id="141" tvg-name="STAR FM" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/star_fm_1770714428.webp" group-title="Radio",30 STAR FM [RTMP]
+null
+#EXTINF:-1 tvg-chno="31" tvg-id="273" tvg-name="VISHIL MAX TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771900056.webp" group-title="Entertainment",31 VISHIL MAX TV
+http://whistletv2.stream.nellaiiptv.com:80/live/whistletv2/index.m3u8
+#EXTINF:-1 tvg-chno="31" tvg-id="273" tvg-name="VISHIL MAX TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771900056.webp" group-title="Entertainment",31 VISHIL MAX TV [RTMP]
+rtmp://whistletv2.stream.nellaiiptv.com/live/whistletv2
+#EXTINF:-1 tvg-chno="32" tvg-id="280" tvg-name="VISHIL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771900184.webp" group-title="Entertainment",32 VISHIL TV
+http://whistletv1.stream.nellaiiptv.com:80/live/whistletv1/index.m3u8
+#EXTINF:-1 tvg-chno="32" tvg-id="280" tvg-name="VISHIL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771900184.webp" group-title="Entertainment",32 VISHIL TV [RTMP]
+rtmp://whistletv1.stream.nellaiiptv.com/live/whistletv1
+#EXTINF:-1 tvg-chno="33" tvg-id="40" tvg-name="AKILAM TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/akilam_tv_1770714523.webp" group-title="Entertainment",33 AKILAM TV
+https://stream.onecloudlive.in/akilamtv/akilamtvhd/index.m3u8
+#EXTINF:-1 tvg-chno="33" tvg-id="40" tvg-name="AKILAM TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/akilam_tv_1770714523.webp" group-title="Entertainment",33 AKILAM TV [RTMP]
+None
+#EXTINF:-1 tvg-chno="34" tvg-id="115" tvg-name="V MUSIC TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/v_music_tv_1770714870.webp" group-title="Music",34 V MUSIC TV
+http://srvvii.nellaiiptv.com:8033/app-restream/5akaf8-vmusictv/index.m3u8
+#EXTINF:-1 tvg-chno="34" tvg-id="115" tvg-name="V MUSIC TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/v_music_tv_1770714870.webp" group-title="Music",34 V MUSIC TV [RTMP]
+
+#EXTINF:-1 tvg-chno="35" tvg-id="455" tvg-name="V BHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789398135.webp" group-title="Devotional",35 V BHAKTHI TV
+https://siii.mystreams.in/live/vbhakthi/index.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-id="455" tvg-name="V BHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789398135.webp" group-title="Devotional",35 V BHAKTHI TV [RTMP]
+
+#EXTINF:-1 tvg-chno="36" tvg-id="257" tvg-name="SACHIN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319576.webp" group-title="Entertainment",36 SACHIN TV
+https://ipcloud.live/sachintv/sachintvhd/index.m3u8
+#EXTINF:-1 tvg-chno="36" tvg-id="257" tvg-name="SACHIN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319576.webp" group-title="Entertainment",36 SACHIN TV [RTMP]
+rtmp://ipcloud.live/sachintv/sachintvhd
+#EXTINF:-1 tvg-chno="37" tvg-id="305" tvg-name="SARVIK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319611.webp" group-title="Entertainment",37 SARVIK TV
+https://live3.onecloudlive.in/sachintv/sarvikhd/index.m3u8
+#EXTINF:-1 tvg-chno="37" tvg-id="305" tvg-name="SARVIK TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319611.webp" group-title="Entertainment",37 SARVIK TV [RTMP]
+
+#EXTINF:-1 tvg-chno="38" tvg-id="306" tvg-name="MALAR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319836.webp" group-title="Entertainment",38 MALAR TV
+https://malartv-sscloud7-in.proxy.nellaiiptv.com/malartv/malartv/playlist.m3u8
+#EXTINF:-1 tvg-chno="38" tvg-id="306" tvg-name="MALAR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319836.webp" group-title="Entertainment",38 MALAR TV [RTMP]
+
+#EXTINF:-1 tvg-chno="39" tvg-id="307" tvg-name="STRABERRY TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319950.webp" group-title="Entertainment",39 STRABERRY TV
+https://strawberrytvhd.stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-id="307" tvg-name="STRABERRY TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777319950.webp" group-title="Entertainment",39 STRABERRY TV [RTMP]
+
+#EXTINF:-1 tvg-chno="40" tvg-id="308" tvg-name="PN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777320043.webp" group-title="Entertainment",40 PN TV
+https://stream.onecloudlive.in/pntv/pntv/index.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-id="308" tvg-name="PN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1777320043.webp" group-title="Entertainment",40 PN TV [RTMP]
+rtmp://pntv.stream.onecloudlive.in/pntv/pntv
+#EXTINF:-1 tvg-chno="41" tvg-id="139" tvg-name="POTHIGAI THENTRAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771245718.webp" group-title="Entertainment",41 POTHIGAI THENTRAL TV
+http://srvvii.nellaiiptv.com:8033/app-restream/eg7ak3-pothigaithendraltv/index.m3u8
+#EXTINF:-1 tvg-chno="41" tvg-id="139" tvg-name="POTHIGAI THENTRAL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771245718.webp" group-title="Entertainment",41 POTHIGAI THENTRAL TV [RTMP]
+rtmp://ipcloud.live:1935/pothigai/thendral
+#EXTINF:-1 tvg-chno="42" tvg-id="304" tvg-name="KATHIR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1776527082.webp" group-title="Entertainment",42 KATHIR TV
+https://kathirtvhd.stream.ipcloud.live/kathirtvhd/livestream/index.m3u8
+#EXTINF:-1 tvg-chno="42" tvg-id="304" tvg-name="KATHIR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1776527082.webp" group-title="Entertainment",42 KATHIR TV [RTMP]
+rtmp://kathirtvhd.stream.ipcloud.live:1935/kathirtvhd/livestream
+#EXTINF:-1 tvg-chno="43" tvg-id="8" tvg-name="NELLAI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/nellai_tv_1771224917.webp" group-title="",43 NELLAI TV
+https://stream.onecloudlive.in/nellaitv/nellaitv/index.m3u8
+#EXTINF:-1 tvg-chno="43" tvg-id="8" tvg-name="NELLAI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/nellai_tv_1771224917.webp" group-title="",43 NELLAI TV [RTMP]
+None
+#EXTINF:-1 tvg-chno="44" tvg-id="477" tvg-name="NILA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789751285.webp" group-title="Music",44 NILA TV
+http://srvvii.nellaiiptv.com:8033/app-restream/nilatv-sas/index.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-id="477" tvg-name="NILA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789751285.webp" group-title="Music",44 NILA TV [RTMP]
+
+#EXTINF:-1 tvg-chno="45" tvg-id="377" tvg-name="KERALA GTPL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1788323566.webp" group-title="Entertainment",45 KERALA GTPL TV
+http://keralagtpltv.stream.nellaiiptv.com:80/keralagtpltv/keralagtpltv/index.m3u8
+#EXTINF:-1 tvg-chno="45" tvg-id="377" tvg-name="KERALA GTPL TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1788323566.webp" group-title="Entertainment",45 KERALA GTPL TV [RTMP]
+
+#EXTINF:-1 tvg-chno="46" tvg-id="474" tvg-name="EYE TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789738364.webp" group-title="Entertainment",46 EYE TV
+http://eyetv.live.mystreams.in:80/live/eyetv/index.m3u8
+#EXTINF:-1 tvg-chno="46" tvg-id="474" tvg-name="EYE TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789738364.webp" group-title="Entertainment",46 EYE TV [RTMP]
+
+#EXTINF:-1 tvg-chno="47" tvg-id="384" tvg-name="ROJA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1785419901.webp" group-title="Entertainment",47 ROJA TV
+http://rojatv.stream.nellaiiptv.com/rojatv/rojatv/index.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-id="384" tvg-name="ROJA TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1785419901.webp" group-title="Entertainment",47 ROJA TV [RTMP]
+
+#EXTINF:-1 tvg-chno="48" tvg-id="385" tvg-name="ROJA ENTERTAINMENT TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1785419966.webp" group-title="Entertainment",48 ROJA ENTERTAINMENT TV
+http://rojatventer.stream.nellaiiptv.com/rojatventer/rojatventer/index.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-id="385" tvg-name="ROJA ENTERTAINMENT TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1785419966.webp" group-title="Entertainment",48 ROJA ENTERTAINMENT TV [RTMP]
+
+#EXTINF:-1 tvg-chno="49" tvg-id="412" tvg-name="POTHIGAI PRIME TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1788111508.webp" group-title="Entertainment",49 POTHIGAI PRIME TV
+http://podhigai-primetv.stream.nellaiiptv.com:80/live/podhigai-primetv/index.m3u8
+#EXTINF:-1 tvg-chno="49" tvg-id="412" tvg-name="POTHIGAI PRIME TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1788111508.webp" group-title="Entertainment",49 POTHIGAI PRIME TV [RTMP]
+
+#EXTINF:-1 tvg-chno="50" tvg-id="400" tvg-name="THARUN MOVIES" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311587.webp" group-title="Movies",50 THARUN MOVIES
+https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
+#EXTINF:-1 tvg-chno="50" tvg-id="400" tvg-name="THARUN MOVIES" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311587.webp" group-title="Movies",50 THARUN MOVIES [RTMP]
+
